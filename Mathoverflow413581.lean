@@ -3587,7 +3587,7 @@ theorem cupRight3_five_strata :
        cons_val,cupRight3Basis,cupWord4,xl,vN,xp,ht,mv,waf] at q0 q1
      simp only[zy,tlMat,tlSinglet,V2,gs,Fin.forall_fin_succ,cons_val,Fin.ext_iff,
        vl,Fin.val_one,Nat.reduceEqDiff,↓reduceIte,Fin.isValue] at q0 q1
-     norm_num at q0 q1;fin_cases j;exacts[q0 fun _ _=>rfl,q1 fun _ h=>(h rfl).elim]
+     norm_num at q0 q1;fin_cases j;exacts[q0,q1]
  · refine⟨-d,1,1,1,0,1,vv ?_ ?_⟩
    · have d0:=O (-d) 1 1 1 0 1 (-12) (-3) 9 6
      obtain⟨⟨a0,a1,a2,a3⟩,⟨b0,b1,b2,b3⟩,_⟩:=wal (-d) 1 1 1 0 1
@@ -6039,9 +6039,9 @@ private lemma Y4 {R : Type*} [CommRing R] {a b c w : Rˣ} {mu d : R}
  apply z8 (a*b*c)
  have e:((a*b*c:Rˣ):R)=g0 univProdP:=by simp[g0,univProdP]
  have h1:g0 (kl*(kl^3*km))=mu:=by
-  rw[hSC.2.1];simp[g0,univProdP,univFactorQ,canonicalMu,sym1,sym2];ring1
+  rw[hSC.2.1];simp[g0,MvPolynomial.eval₂_sub,univProdP,univFactorQ,canonicalMu,sym1,sym2];ring1
  have h2:g0 (kl*univLoopNum)=cubicPoly (a:R) b c (w:R):=by
-  rw[hSC.1];simp[g0,univProdP,univLoopNum,cubicPoly,sym1,sym2];ring1
+  rw[hSC.1];simp[g0,MvPolynomial.eval₂_sub,univProdP,univLoopNum,cubicPoly,sym1,sym2];ring1
  rw[Xc,mul_sub,←QT,e,←xl g0,h1,←xl g0,h2,hSC.2.2,sub_self]
 private noncomputable def yf {R : Type*} [CommRing R] {a b c w : Rˣ} {mu d : R}
  (hSC : VO a b c w mu d) : kq →+* R :=
@@ -8435,7 +8435,7 @@ private lemma y6 {n d : ℕ} (hn : 2 ≤ n) (hd : 2 ≤ d)
  let A:=MonoidAlgebra ℂ (kw n d)
  have l:∀ g:kw n d,∃ x,π x=mS g 1:=fun g=>by
   obtain⟨w,rfl⟩:=QuotientGroup.mk_surjective g
-  refine FreeGroup.induction_on (C:=fun w=>∃ x,π x=mS (QuotientGroup.mk w) 1)
+  refine FreeGroup.induction_on (motive:=fun w=>∃ x,π x=mS (QuotientGroup.mk w) 1)
    w ⟨1,by simp[MonoidAlgebra.one_def]⟩ (fun i=>let ⟨x,hx⟩:=hs i;⟨c⁻¹•x,by
    rw[map_smul,hx,xg,QX,inv_mul_cancel₀ hc];rfl⟩) (fun i _=>let ⟨x,hx⟩:=a i;⟨c•x,by
    rw[map_smul,hx,xg,QX,mul_inv_cancel₀ hc];rfl⟩) (fun u v ⟨xu,hu⟩ ⟨xv,hv⟩=>⟨xu*xv,by

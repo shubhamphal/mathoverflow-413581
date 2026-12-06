@@ -8,6 +8,8 @@ public import Mathlib.RingTheory.SimpleModule.WedderburnArtin
 
 @[expose] public section
 
+set_option maxSynthPendingDepth 3
+
 namespace Mathoverflow413581
 
 /-- Total `R`-linear lift from `RingQuot r` extending `f` when `f` respects `r` (`0` else). -/
