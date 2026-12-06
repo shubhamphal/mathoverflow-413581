@@ -6039,9 +6039,9 @@ private lemma Y4 {R : Type*} [CommRing R] {a b c w : Rˣ} {mu d : R}
  apply z8 (a*b*c)
  have e:((a*b*c:Rˣ):R)=g0 univProdP:=by simp[g0,univProdP]
  have h1:g0 (kl*(kl^3*km))=mu:=by
-  rw[hSC.2.1];simp[g0,MvPolynomial.eval₂_sub,univProdP,univFactorQ,canonicalMu,sym1,sym2];ring1
+  rw[hSC.2.1];simp only[univFactorQ,map_mul,map_sub];simp[g0,univProdP,canonicalMu,sym1,sym2];ring1
  have h2:g0 (kl*univLoopNum)=cubicPoly (a:R) b c (w:R):=by
-  rw[hSC.1];simp[g0,MvPolynomial.eval₂_sub,univProdP,univLoopNum,cubicPoly,sym1,sym2];ring1
+  rw[hSC.1];simp only[univLoopNum,map_mul,map_sub];simp[g0,univProdP,cubicPoly,sym1,sym2];ring1
  rw[Xc,mul_sub,←QT,e,←xl g0,h1,←xl g0,h2,hSC.2.2,sub_self]
 private noncomputable def yf {R : Type*} [CommRing R] {a b c w : Rˣ} {mu d : R}
  (hSC : VO a b c w mu d) : kq →+* R :=
