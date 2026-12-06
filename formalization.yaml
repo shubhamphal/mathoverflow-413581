@@ -1,0 +1,381 @@
+version: "v0.4"
+
+project:
+  name: "mathoverflow-413581"
+  description: >-
+    Lean 4 formalization resolving MathOverflow question 413581 ("Coxeter's braid group quotients",
+    posed by Hauke Reddmann) on regular-isotopy braid-tangle algebras T_n(R; a, b, c, w, mu, delta)
+    governed by a cubic crossing-resolution skein relation: unconditional module-finiteness of T_4
+    over every commutative ring and every field (648 <= finrank T_4 <= 1096), exact Reidemeister
+    self-consistency criterion and five-stratum rational classification of tau_0 T_3, universal free
+    bases of ranks 1, 4, 40, 1096 for T_1, T_2, T_3, T_4 (and 1, 3, 24, 648 for H_{n,3}) with free
+    cup filtration (16, 448) and unique two-cup closure functional, split 28-block Wedderburn-Artin
+    isomorphisms over F_61, Q(omega), and Q(omega)(a, b, c), non-semisimple E_7 hypersurface
+    degeneration (Gram ranks 10, 12, 9, 4 and subexceptional limits 7 - 3 m), and shifted Coxeter
+    threshold infinite-dimensionality including T_n for all n >= 6.
+  authors:
+    - "Shubham Milind Phal"
+    - "Gemini (Google DeepMind)"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Shubham Milind Phal"
+
+classification:
+  arxiv:
+    - "math.GR"
+    - "math.GT"
+    - "math.RT"
+  msc2020:
+    - "16S99"
+    - "20F36"
+    - "57K10"
+    - "57K14"
+    - "57K16"
+
+sources:
+  - id: "proof-paper"
+    type: "original-proof"
+    title: "Universal Freeness, Structure, and Degeneration of Quartic Braid-Tangle Algebras"
+    authors:
+      - "Shubham Milind Phal"
+      - "Gemini (Google DeepMind)"
+    location: "paper/mathoverflow_413581.pdf"
+    relationship: "other"
+    license: "Apache-2.0"
+    author_endorsement: "participated"
+    note: >-
+      Complete 25-page proof and exposition included in paper/mathoverflow_413581.tex and
+      paper/mathoverflow_413581.pdf with line-anchored correspondence to Mathoverflow413581.lean.
+  - id: "mathoverflow-413581"
+    type: "other"
+    title: "Coxeter's braid group quotients"
+    authors:
+      - "Hauke Reddmann"
+    location: "https://mathoverflow.net/questions/413581"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      MathOverflow question 413581 (asked January 11, 2022, edited January 12, 2022), posing the
+      finiteness, dimension, and degeneration problem for braid-tangle algebras extending Coxeter's
+      truncated braid group quotients by Temperley-Lieb generators and higher-degree skein
+      relations, including the four-strand quartic case and E_7 degeneration; T_5 and generic
+      n >= 6 remain outside the scope of this work.
+  - id: "arXiv:2511.10959"
+    type: "preprint"
+    title: "Fundamentals of cubic skein modules"
+    authors:
+      - "R. P. Bakshi"
+      - "A. Christiana"
+      - "H. Guo"
+      - "D. Ibarra"
+      - "L. H. Kauffman"
+      - "G. Montoya-Vega"
+      - "S. Mukherjee"
+      - "J. H. Przytycki"
+      - "X. Wang"
+    location: "https://arxiv.org/abs/2511.10959"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Preprint (2025): regular-isotopy unoriented cubic skein laws and framing constraints matched
+      algebraically to IsSelfConsistent in Proposition 1.1.
+  - id: "https://doi.org/10.1016/j.jpaa.2012.04.013"
+    type: "article"
+    title: "The cubic Hecke algebra on at most 5 strands"
+    authors:
+      - "I. Marin"
+    location: "https://doi.org/10.1016/j.jpaa.2012.04.013"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Journal of Pure and Applied Algebra 216 (2012), no. 12, 2754-2782: freeness and 27-coset
+      structure of the cubic Hecke algebra H_{4,3} of rank 648 = |G_25|.
+  - id: "https://doi.org/10.1090/S0002-9947-1989-0992598-X"
+    type: "article"
+    title: "Braids, link polynomials and a new algebra"
+    authors:
+      - "J. S. Birman"
+      - "H. Wenzl"
+    location: "https://doi.org/10.1090/S0002-9947-1989-0992598-X"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Transactions of the American Mathematical Society 313 (1989), no. 1, 249-273: cubic
+      Birman-Murakami-Wenzl braid-tangle algebra recovered as the d = 3 boundary stratum.
+  - id: "https://doi.org/10.1016/S1631-073X(02)02590-6"
+    type: "article"
+    title: "On the exceptional series, and its descendants"
+    authors:
+      - "P. Deligne"
+      - "B. H. Gross"
+    location: "https://doi.org/10.1016/S1631-073X(02)02590-6"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Comptes Rendus Mathematique Academie des Sciences Paris 335 (2002), no. 11, 877-881:
+      subexceptional E_7 minuscule dimensions matched by the classical loop limit 7 - 3 m.
+  - id: "https://doi.org/10.1088/0305-4470/36/7/310"
+    type: "article"
+    title: "R-matrices and the magic square"
+    authors:
+      - "B. W. Westbury"
+    location: "https://doi.org/10.1088/0305-4470/36/7/310"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Journal of Physics A 36 (2003), no. 7, 1947-1959 (corrigendum 36 (2003), no. 11, 2857):
+      quartic R-matrices of the subexceptional Freudenthal-Deligne E_7 family.
+
+status:
+  scope: >-
+    Complete axiom-free formalization resolving the four-strand quartic tangle algebra finiteness,
+    universal freeness, Wedderburn-Artin decomposition, E_7 hypersurface degeneration, and shifted
+    Coxeter threshold problem of MathOverflow 413581: equivalence with the regular-isotopy cubic
+    skein relation and spin-3/2 consistency, universal spanning of T_1..T_4 by 1, 4, 40, 1096
+    words and unconditional module-finiteness of T_4 over every commutative ring and field, exact
+    Reidemeister self-consistency characterization and all five rational strata of tau_0 T_3,
+    split 28-block Wedderburn-Artin isomorphisms over F_61, Q(omega), and Q(omega)(a, b, c),
+    universal self-consistent ring integrality and exact free bases (1, 4, 40, 1096 for T_n and
+    1, 3, 24, 648 for H_{n,3}) with cup-ideal filtration (16, 448) and unique two-cup closure
+    functional cl_4, universal E_7 radical drop and non-semisimplicity with exact Gram ranks
+    (10, 12, 9, 4) and subexceptional limits 7 - 3 m, and reduced Burau proof of Coxeter
+    infiniteness for 1/n + 1/d <= 1/2, shifted threshold 1/n + 1/(k - 1) <= 1/2 for degree-k
+    tangle algebras, and infinite rank of T_n for all n >= 6. Finiteness of T_5 and generic
+    specializations of T_n (n >= 6) remain open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Gemini"
+      framework: "Google DeepMind multi-agent proving harness"
+      tool_setup: >-
+        Gemini multi-agent system performing mathematical proof discovery, Lean 4 formalization,
+        independent kernel and comparator verification, and companion AMS LaTeX paper authoring.
+      cost:
+        spend_usd: "not tracked"
+        hardware: "cloud compute"
+      prompting_notes: >-
+        Problem sourced from MathOverflow question 413581 ("Coxeter's braid group quotients") by
+        Hauke Reddmann; formalized from first principles on top of Mathlib without sorry,
+        native_decide, heartbeat overrides, or custom axioms, and audited independently.
+  notes: >-
+    Human author directed problem selection, prior-art verification, and submission review; Gemini
+    agents developed the proofs and Lean 4 formalization in Mathoverflow413581.lean and prepared
+    paper/mathoverflow_413581.tex.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Shubham Milind Phal"
+  notes: >-
+    Independently verified on Lean v4.35.0-rc2 with warningAsError, full Mathlib standard linter
+    set, leanchecker external kernel replay, and official comparator check against standalone
+    Challenge.lean; all 25 exported theorems use no axioms beyond propext, Classical.choice, and
+    Quot.sound.
+
+fidelity:
+  divergences: >-
+    Representation maps liftLinear, toCubicHecke, repM0, repW12, repTL, repAug, bmmRep24, and
+    wedderburnMap28 are packaged as total R-linear maps that extend the generator assignment via
+    RingQuot.liftAlgHom whenever the defining relations hold and default to 0 otherwise, keeping
+    all public definitions free of relation-proof arguments while the exported theorems establish
+    the full R-algebra homomorphisms and Wedderburn-Artin isomorphisms. In Section 5.1, UnivRing
+    quotients Z[a^(+-1), b^(+-1), c^(+-1)][delta] by the unit-rescaled relation p^3 q delta - P_1
+    (where P_0(p^3) = p P_1 and p = a b c is a unit in UnivBase), which generates the identical
+    ideal as p^4 q delta - P_0(p^3).
+
+alignment:
+  definitions:
+    - source: "Definition 1.1 (Quartic regular-isotopy braid-tangle algebra T_n(R))"
+      lean: "Mathoverflow413581.QuarticTangleAlgebra"
+      module: "Mathoverflow413581"
+      note: "RingQuot of FreeAlgebra R (TangleGen n) by braid, TL, hook-slide, and cubic skein laws."
+    - source: "Definition 1.2 (Reidemeister self-consistency)"
+      lean: "Mathoverflow413581.IsSelfConsistent"
+      module: "Mathoverflow413581"
+      note: "Triple condition w = (a b c)^3, mu = canonicalMu a b c, and mu * delta = P_0(w)."
+    - source: "Definition 1.1 (Cubic Hecke quotient H_{n,3}(R; a, b, c))"
+      lean: "Mathoverflow413581.CubicHeckeAlgebra"
+      module: "Mathoverflow413581"
+      note: "RingQuot of R[B_n] by the monic cubic relation (s_i - a)(s_i - b)(s_i - c) = 0."
+    - source: "Section 3.1 (Double-cup 4-dimensional cell representation M_0)"
+      lean: "Mathoverflow413581.repM0"
+      module: "Mathoverflow413581"
+      note: "Explicit 4 x 4 matrix representation of T_4(R) on the double-cup cell module."
+    - source: "Section 3.1 (Invariant bilinear Gram matrix G_0 on M_0)"
+      lean: "Mathoverflow413581.gramM0"
+      module: "Mathoverflow413581"
+      note: "4 x 4 invariant cellular Gram matrix associated with repM0."
+    - source: "Section 3.1 (Single-cup 12-dimensional cell representation W_lambda)"
+      lean: "Mathoverflow413581.repW12"
+      module: "Mathoverflow413581"
+      note: "Closed-form 12 x 12 matrix representation of T_4(R) for each root lambda in {a, b, c}."
+    - source: "Section 3.1 (Invariant bilinear Gram matrix G_lambda on W_lambda)"
+      lean: "Mathoverflow413581.gramW12"
+      module: "Mathoverflow413581"
+      note: "12 x 12 invariant cellular Gram matrix associated with repW12."
+    - source: "Section 3.2 (Kauffman-bracket Temperley-Lieb representation rho_TL)"
+      lean: "Mathoverflow413581.repTL"
+      module: "Mathoverflow413581"
+      note: "All-strand 2^n x 2^n quantum-sl_2 singlet tensor representation of T_n(R)."
+    - source: "Section 3.2 (One-dimensional scalar augmentation rho_aug)"
+      lean: "Mathoverflow413581.repAug"
+      module: "Mathoverflow413581"
+      note: "One-dimensional character T_n(R) -> R sending sigma_i and tau_i to 1."
+    - source: "Section 4.1 (24-block cubic Hecke Wedderburn map Psi)"
+      lean: "Mathoverflow413581.bmmMap24"
+      module: "Mathoverflow413581"
+      note: "Direct-sum representation of H_{4,3}(R) into 24 matrix blocks of total dimension 648."
+    - source: "Section 4.1 (28-block quartic tangle Wedderburn map Phi)"
+      lean: "Mathoverflow413581.wedderburnMap28"
+      module: "Mathoverflow413581"
+      note: "Combined 28-block map for T_4(R) (24 braid blocks + W_a, W_b, W_c + M_0, dim 1096)."
+    - source: "Section 5.1 (Universal Reidemeister self-consistent ring U)"
+      lean: "Mathoverflow413581.UnivRing"
+      module: "Mathoverflow413581"
+      note: "Universal quotient Z[a^(+-1), b^(+-1), c^(+-1), delta] / (p^3 q delta - P_1)."
+    - source: "Section 5.1 (Universal specialization homomorphism U -> R)"
+      lean: "Mathoverflow413581.univLift"
+      module: "Mathoverflow413581"
+      note: "Classifying specialization map attached to a self-consistent tuple (a, b, c, delta)."
+    - source: "Section 1.1 and Section 7.1 (Coxeter truncated braid group B_n(d))"
+      lean: "Mathoverflow413581.CoxeterBraidGroup"
+      module: "Mathoverflow413581"
+      note: "Quotient of B_n by the normal closure of sigma_i^d = 1 (0 <= i < n - 1)."
+    - source: "Section 1.3 and Section 7.2 (General degree-k braid-tangle algebra T_{n,k})"
+      lean: "Mathoverflow413581.DegreeKTangleAlgebra"
+      module: "Mathoverflow413581"
+      note: "n-strand regular-isotopy braid-tangle algebra with degree-(k-1) crossing resolution."
+  statements:
+    - source: "Proposition 1.1(1) (Equivalence with the regular-isotopy cubic skein relation)"
+      lean: "Mathoverflow413581.bakshi_cubicSkein_equivalence"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Algebraic equivalence of IsSelfConsistent with the cubic skein framing and loop laws."
+    - source: "Proposition 1.1(2) (Spin-3/2 quantum U_q(sl_2) self-consistency)"
+      lean: "Mathoverflow413581.spinThreeHalf_selfConsistent"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "IsSelfConsistent holds for (v^9, -v^(-3), v^(-11)), w = -v^(-15), delta = -[4]_{v^2}."
+    - source: "Theorem 1.3(1) and Section 2.2 (Universal spanning of H_{1,3}..H_{4,3})"
+      lean: "Mathoverflow413581.cubicHecke_span_le_four"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Explicit spanning sets of sizes 1, 3, 24, 648 for H_{1,3}..H_{4,3} over any CommRing."
+    - source: "Theorem 1.3(1) and Section 2.3 (Universal spanning of T_1..T_4 by 1, 4, 40, 1096)"
+      lean: "Mathoverflow413581.quarticTangle_span_le_four"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Explicit spanning families of sizes 1, 4, 40, 1096 for T_1..T_4 for all parameters."
+    - source: "Theorem 1.3(1) (Unconditional module-finiteness of the four-strand algebra T_4)"
+      lean: "Mathoverflow413581.quarticTangle4_module_finite"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Module.Finite R (QuarticTangleAlgebra R 4 a b c w mu delta) for all parameters."
+    - source: "Theorem 1.2(1) and Section 3.2 (Universal three-strand braid-defect relation)"
+      lean: "Mathoverflow413581.cupRight3_braid_defect"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Exact 4-term linear dependence among {tau_0, tau_0 s_1, tau_0 s_1^(-1), tau_0 tau_1}."
+    - source: "Theorem 1.2(1) (Necessity of Reidemeister self-consistency)"
+      lean: "Mathoverflow413581.reidemeister_selfConsistency_of_linearIndependent"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "R-linear independence of cupRight3Basis over nontrivial R implies IsSelfConsistent."
+    - source: "Theorem 1.2(2) (Five-stratum rational classification of tau_0 T_3)"
+      lean: "Mathoverflow413581.cupRight3_five_strata"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Universal bound dim <= 4 and rational witnesses realizing all d in {4, 3, 2, 1, 0}."
+    - source: "Theorem 1.3(4) and Lemma 4.1 (Modular-to-field Wedderburn lifting modulo 61)"
+      lean: "Mathoverflow413581.wedderburn_of_mod61"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Lifts F_61 splitting at (1, 2, 3) to 24- and 28-block Wedderburn isomorphisms over K."
+    - source: "Theorem 1.3(4) (Split 28-block Wedderburn-Artin decomposition over F_61)"
+      lean: "Mathoverflow413581.quarticTangle4_wedderburn28_F61"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "28-block full matrix algebra isomorphism and finrank 1096 over ZMod 61."
+    - source: "Theorem 1.3(4) (Generic 24- and 28-block split Wedderburn-Artin theorem)"
+      lean: "Mathoverflow413581.quarticTangle4_wedderburn28_generic"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Full matrix-product splitting and semisimplicity of H_{4,3} and T_4 over Q(omega)(a,b,c)."
+    - source: "Theorem 1.3(4) (Characteristic-zero 28-block Wedderburn-Artin splitting over Q(omega))"
+      lean: "Mathoverflow413581.quarticTangle4_wedderburn28_Q_omega"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "28-block matrix isomorphism, semisimplicity, and finrank 1096 over Q(omega) at (1,2,3)."
+    - source: "Proposition 5.1 (Generic embedding and integrality of UnivRing)"
+      lean: "Mathoverflow413581.univLift_gen_injective"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Injective ring homomorphism embedding UnivRing into GenericFuncField = Q(omega)(a,b,c)."
+    - source: "Theorem 1.3(2) (Universal free basis of rank 1096 for T_4(R))"
+      lean: "Mathoverflow413581.quarticTangle4_free_basis"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "tangleBasis1096 is an R-basis of T_4(R) for every self-consistent CommRing R."
+    - source: "Theorem 1.3(2) (Universal free bases of ranks 1, 4, 40, 1096 for T_1..T_4)"
+      lean: "Mathoverflow413581.quarticTangle_free_bases_le_four"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Free R-bases of ranks 1, 4, 40, 1096 for T_1..T_4 and linear independence in tau_0 T_3."
+    - source: "Theorem 1.3(2) (Universal free bases of ranks 1, 3, 24, 648 for H_{1,3}..H_{4,3})"
+      lean: "Mathoverflow413581.cubicHecke_free_bases_le_four"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Free R-bases of ranks 1, 3, 24, 648 for H_{1,3}..H_{4,3} over any CommRing R."
+    - source: "Theorem 1.2(1) (Reidemeister self-consistency equivalence)"
+      lean: "Mathoverflow413581.reidemeister_selfConsistency_iff"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Linear independence of cupRight3Basis over nontrivial R is equivalent to IsSelfConsistent."
+    - source: "Theorem 1.3(1) (Sharp field dimension bounds and top-dimension dichotomy)"
+      lean: "Mathoverflow413581.quarticTangle4_finrank_bounds_and_iff"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Bounds 24 <= dim T_3 <= 40, 648 <= dim T_4 <= 1096, and top-dim iff IsSelfConsistent."
+    - source: "Theorem 1.3(3) (Free cup-ideal filtration and unique two-cup closure functional)"
+      lean: "Mathoverflow413581.quarticTangle4_filtration_and_closure"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Free ranks 16 of I_0 and 448 of I_1 = ker(toCubicHecke), plus unique cl_4 : T_4 -> R."
+    - source: "Theorem 1.4(1) (Universal E_7 hypersurface radical drop and non-semisimplicity)"
+      lean: "Mathoverflow413581.e7_hypersurface_radical_and_nonsemisimple"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "On a b^3 = -1 (b^4 != 1, b+c != 0, mu != 0): dim 1096, rk <= 10, 9, non-semisimple."
+    - source: "Theorem 1.4(2) (Exact Gram ranks (10, 12, 9, 4) on the E_7 hypersurface)"
+      lean: "Mathoverflow413581.e7_hypersurface_exact_gram_ranks"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Exact Gram ranks (10, 12, 9, 4) and sum of squares 341 over ZMod 37, Q, and Q(b, c)."
+    - source: "Theorem 1.4(3) (Subexceptional E_7 classical loop limit 7 - 3 m and spin-3/2 limit -4)"
+      lean: "Mathoverflow413581.e7_subexceptional_classical_limit"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Limit 7 - 3 m as u -> 1 yielding {-2, -8, -14, -20, -32, -56}, and spin-3/2 limit -4."
+    - source: "Theorem 1.5(1) (Coxeter braid group infiniteness for 1/n + 1/d <= 1/2)"
+      lean: "Mathoverflow413581.coxeter_braid_infinite_above_threshold"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Existence of an infinite-order element in B_n / <sigma_i^d = 1> whenever 1/n + 1/d <= 1/2."
+    - source: "Theorem 1.5(2) (Infinite-dimensional degree-k tangle algebras above shifted threshold)"
+      lean: "Mathoverflow413581.degreeKTangle_infinite_above_shifted_threshold"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Distinct roots and tau_i != 0 with infinite C-dimension for all 1/n + 1/(k-1) <= 1/2."
+    - source: "Theorem 1.5(3) (Infinite rank of quartic tangle algebras T_n for all n >= 6)"
+      lean: "Mathoverflow413581.quarticTangle_infinite_ge_six"
+      module: "Mathoverflow413581"
+      status: "proved"
+      note: "Module non-finiteness for n >= 6 on a self-consistent complex E_7 point and over UnivRing."

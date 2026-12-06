@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Mathoverflow413581.bakshi_cubicSkein_equivalence",
+    "Mathoverflow413581.spinThreeHalf_selfConsistent",
+    "Mathoverflow413581.cubicHecke_span_le_four",
+    "Mathoverflow413581.quarticTangle_span_le_four",
+    "Mathoverflow413581.quarticTangle4_module_finite",
+    "Mathoverflow413581.cupRight3_braid_defect",
+    "Mathoverflow413581.reidemeister_selfConsistency_of_linearIndependent",
+    "Mathoverflow413581.cupRight3_five_strata",
+    "Mathoverflow413581.wedderburn_of_mod61",
+    "Mathoverflow413581.quarticTangle4_wedderburn28_F61",
+    "Mathoverflow413581.quarticTangle4_wedderburn28_generic",
+    "Mathoverflow413581.quarticTangle4_wedderburn28_Q_omega",
+    "Mathoverflow413581.univLift_gen_injective",
+    "Mathoverflow413581.quarticTangle4_free_basis",
+    "Mathoverflow413581.quarticTangle_free_bases_le_four",
+    "Mathoverflow413581.cubicHecke_free_bases_le_four",
+    "Mathoverflow413581.reidemeister_selfConsistency_iff",
+    "Mathoverflow413581.quarticTangle4_finrank_bounds_and_iff",
+    "Mathoverflow413581.quarticTangle4_filtration_and_closure",
+    "Mathoverflow413581.e7_hypersurface_radical_and_nonsemisimple",
+    "Mathoverflow413581.e7_hypersurface_exact_gram_ranks",
+    "Mathoverflow413581.e7_subexceptional_classical_limit",
+    "Mathoverflow413581.coxeter_braid_infinite_above_threshold",
+    "Mathoverflow413581.degreeKTangle_infinite_above_shifted_threshold",
+    "Mathoverflow413581.quarticTangle_infinite_ge_six"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
